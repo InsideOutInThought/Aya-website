@@ -50,7 +50,7 @@
   .handle{display:grid;grid-template-columns:60px 1fr auto;gap:18px;align-items:center;background:rgba(255,255,255,.06);border:1.5px solid rgba(212,166,42,.55);border-radius:16px;padding:18px 22px;text-decoration:none;color:#fff;transition:background .2s ease, transform .2s ease;}
   .handle:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
   .handle .ico{width:60px;height:60px;border-radius:50%;background:var(--forest);border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;}
-  .handle .ico svg{width:28px;height:28px;}
+  .handle .ico img{display:block;width:28px;height:28px;}
   .handle .txt{min-width:0;}
   .handle .where{display:block;font-family:var(--serif);font-size:1.7rem;font-weight:600;line-height:1.1;}
   .handle .at{display:block;font-size:.95rem;color:var(--gold-light);overflow-wrap:anywhere;}
@@ -210,12 +210,12 @@
     </div>
     <div class="handles">
       <a class="handle reveal" href="https://www.instagram.com/ayarecoverywellness/" target="_blank" rel="noopener">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#F4D57E" stroke-width="2"><rect x="5" y="5" width="22" height="22" rx="6.5"/><circle cx="16" cy="16" r="5"/><circle cx="22.6" cy="9.4" r="1.3" fill="#F4D57E" stroke="none"/></svg></span>
+        <span class="ico" aria-hidden="true"><img src="assets/icon-instagram-white.svg" alt="" width="28" height="28"></span>
         <span class="txt"><span class="where">Instagram</span><span class="at">@ayarecoverywellness</span></span>
         <span class="go" aria-hidden="true">&rarr;</span>
       </a>
       <a class="handle reveal" href="https://www.facebook.com/ayarecoverywellness" target="_blank" rel="noopener">
-        <span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="#F4D57E"><path d="M18.4 28V17.4h3.6l.5-4.2h-4.1v-2.6c0-1.2.3-2 2.1-2h2.2V4.9c-.4-.1-1.7-.2-3.2-.2-3.2 0-5.3 1.9-5.3 5.5v3H10.6v4.2h3.6V28Z"/></svg></span>
+        <span class="ico" aria-hidden="true"><img src="assets/icon-facebook-white.svg" alt="" width="28" height="28"></span>
         <span class="txt"><span class="where">Facebook</span><span class="at">Aya Recovery &amp; Wellness</span></span>
         <span class="go" aria-hidden="true">&rarr;</span>
       </a>
@@ -294,9 +294,8 @@
       </span>
       <span class="social">
         <span class="lbl">Follow along</span>
-        <a href="https://www.facebook.com/ayarecoverywellness" target="_blank" rel="noopener">Facebook</a>
-        <span class="sep">&nbsp;&middot;&nbsp;</span>
-        <a href="https://www.instagram.com/ayarecoverywellness/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/ayarecoverywellness" target="_blank" rel="noopener" aria-label="Aya Recovery &amp; Wellness on Facebook"><img src="assets/icon-facebook-white.svg" alt="" aria-hidden="true" width="22" height="22"></a>
+        <a href="https://www.instagram.com/ayarecoverywellness/" target="_blank" rel="noopener" aria-label="Aya Recovery &amp; Wellness on Instagram"><img src="assets/icon-instagram-white.svg" alt="" aria-hidden="true" width="22" height="22"></a>
       </span>
     </div>
   </div>

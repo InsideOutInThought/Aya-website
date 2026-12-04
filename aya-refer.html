@@ -65,7 +65,9 @@
   .pq-item[open] .chev{transform:rotate(180deg);}
   .pq-item .pq-body{padding:0 24px 22px;color:var(--graphite);font-size:.98rem;line-height:1.65;}
   .pq-item .pq-body p{margin:0 0 1em;}
+  .pq-item .pq-body p:last-child{margin-bottom:0;}
   .pq-item .pq-body strong{color:var(--charcoal);}
+  .pq-item + .pq-item{margin-top:12px;}
   .pq-item .pq-body .pq-cite{margin:16px 0 0;padding-top:12px;border-top:1px solid rgba(212,166,42,.35);font-size:.8rem;font-weight:700;letter-spacing:.04em;color:#5e6b66;}
   @media(prefers-reduced-motion:reduce){.pq-item .chev{transition:none;}}
 
@@ -384,7 +386,7 @@
       <div class="reveal">
         <span class="ic" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="#F4D57E" stroke-width="1.8"><rect x="4" y="10" width="20" height="9" rx="4.5" transform="rotate(-40 14 14)"/><path d="M11 9l7 9" /></svg></span>
         <dt>MAT</dt>
-        <dd><b>Welcome and protected.</b> Prescribed medications, including MAT, are never a barrier to admission.</dd>
+        <dd><b>Welcome and protected.</b> MAT is never a barrier to admission. Other prescribed medications are reviewed privately, one woman at a time.</dd>
       </div>
       <div class="reveal">
         <span class="ic" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="#F4D57E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v19M8 24h12M6 8h16"/><path d="M6 8l-3 8h6zM22 8l-3 8h6z"/></svg></span>
@@ -394,7 +396,10 @@
       <div class="reveal">
         <span class="ic" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="#F4D57E" stroke-width="1.8" stroke-linejoin="round"><path d="M14 23S4 17 4 10a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 7-10 13-10 13Z"/><path d="M9 13h3l1.5-3 2 6 1.5-3h2" stroke-linecap="round"/></svg></span>
         <dt>Clinical care</dt>
-        <dd>Continuing outpatient care, IOP, and prescriber appointments are <b>required</b> and coordinated with her providers.</dd>
+        <dd>
+          <p>Continuing outpatient care, IOP, and prescriber appointments are <b>required</b> and coordinated with her providers.</p>
+          <p class="nofit-more">Referring from a program? If she has a co-occurring mental health condition, her mental health care is in place before she moves in, and her discharge summary helps us plan.</p>
+        </dd>
       </div>
       <div class="reveal">
         <span class="ic" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" stroke="#F4D57E" stroke-width="1.8"><ellipse cx="11" cy="8" rx="7" ry="3"/><path d="M4 8v5c0 1.7 3 3 7 3s7-1.3 7-3V8"/><path d="M4 13v5c0 1.7 3 3 7 3"/><ellipse cx="18" cy="17" rx="6" ry="2.6"/><path d="M12 17v4c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6v-4"/></svg></span>
@@ -418,6 +423,28 @@
 
     <section class="pq" aria-labelledby="pq-title">
       <div class="ruletitle reveal"><h2 id="pq-title">Questions from partners</h2></div>
+      <details class="pq-item reveal" id="refer-before-opening">
+        <summary>Can I refer someone before you open?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="pq-body">
+          <p>Yes. We're building referral pathways now, ahead of our Fall 2027 opening. <a class="textlink" href="#connect">Get Aya on your list</a>, and when you have someone in mind, <a class="textlink" href="tel:+19043723723">call us</a>. <strong>We'll time the referral with you.</strong></p>
+        </div>
+      </details>
+      <details class="pq-item reveal" id="mental-health-care">
+        <summary>What if she has a co-occurring mental health condition?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="pq-body">
+          <p>Many of the women we serve do, and a diagnosis alone never excludes her. Roots &amp; Wings has no clinical staff, so her care has to be in place.</p>
+          <p>Referred from a program, <strong>her mental health care is established before she moves in</strong>: a named provider, and a visit in the last 30 days or a scheduled appointment. Her discharge summary helps us plan.</p>
+          <p>Self-referred, she may be admitted conditionally, with a first appointment scheduled within 7 days of move-in.</p>
+          <p>If she is experiencing active psychosis, or symptoms that need more care than a Level II home can safely give, we help her reach a higher level of care. She may apply again once she is medically stabilized.</p>
+        </div>
+      </details>
+      <details class="pq-item reveal" id="confirming-60-days">
+        <summary>How do you confirm her 60 days?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="pq-body">
+          <p>We verify where we can, and she attests always: a 17-panel screen at admission with lab confirmation, one outside source with her consent when she has one, and her signed statement with her substance-free date.</p>
+          <p><strong>With her consent, your records can be that outside source.</strong></p>
+        </div>
+      </details>
       <details class="pq-item reveal" id="cannabis-and-mat">
         <summary>Why are medical cannabis and MAT treated differently?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
         <div class="pq-body">
@@ -427,6 +454,41 @@
           <p>One is prescribed. The other is certified. That's the distinction.</p>
           <p>Using medical cannabis now and ready to stop? <a class="textlink" href="tel:+19043723723">Call anyway</a>. We'll talk it through and time the referral with you.</p>
           <p class="pq-cite">Florida Statutes &sect;397.487(3)(a)3 &middot; &sect;397.487(13)</p>
+        </div>
+      </details>
+      <details class="pq-item reveal" id="recovery-path">
+        <summary>Does she have to follow a particular recovery path?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="pq-body">
+          <p>No. 12-Step, SMART Recovery, faith-based, or her own path. Roots &amp; Wings is <strong>spiritually non-prescriptive</strong>.</p>
+          <p>Her continuing outpatient care, IOP, and prescriber appointments are required. How she walks her recovery is hers.</p>
+        </div>
+      </details>
+      <details class="pq-item reveal" id="length-of-stay">
+        <summary>How long does she stay?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="pq-body">
+          <p>Roots &amp; Wings is built for a stay of about 16 months, the time a slower journey through all eight levels takes. Some women move faster. If she needs longer, we review it with her, one woman at a time.</p>
+          <p><strong>No level runs on a clock.</strong> When she's ready, her next step is planned with her.</p>
+        </div>
+      </details>
+      <details class="pq-item reveal" id="paying">
+        <summary>What if she can't pay right away?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="pq-body">
+          <p>Every woman pays the same published rate, and we share it when you call. If she isn't working yet, <strong>deferred payment is available</strong>, including the admission fee, under written criteria that are the same for everyone.</p>
+          <p>Work comes when she's ready. It is never on a fixed clock.</p>
+        </div>
+      </details>
+      <details class="pq-item reveal" id="missing-papers">
+        <summary>What if she's missing her ID or other papers?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="pq-body">
+          <p>On her first or second day, we go through her ID, birth certificate, and Social Security card with her, and <strong>help her start replacing whatever is missing</strong>. We call it Root Papers.</p>
+          <p>Aya covers the fees up front, and she repays them once she's working, with no interest. Her papers stay with her, in her own lockbox.</p>
+        </div>
+      </details>
+      <details class="pq-item reveal" id="safety">
+        <summary>How do you keep her safe?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="pq-body">
+          <p>Roots &amp; Wings is women-only, and our address is shared only with referring partners and accepted applicants.</p>
+          <p><strong>Every bedroom has a smart lock, and her code is hers.</strong> No overnight guests. Naloxone is on site, and staff are trained to use it.</p>
         </div>
       </details>
     </section>
@@ -442,7 +504,7 @@
       <ol class="steps">
       <li class="reveal"><span class="n">1</span><h3>Call or email</h3><p>Reach us at <a href="tel:+19043723723">(904) 372-3723</a> or by email. We respond within one business day.</p></li>
       <li class="reveal" style="transition-delay:.08s"><span class="n">2</span><h3>A conversation</h3><p>A short conversation with her, and with you. We look at her strengths, not just her risks.</p></li>
-      <li class="reveal" style="transition-delay:.16s"><span class="n">3</span><h3>Conditional admission</h3><p>If it's a fit, we review the house agreement, confirm her appointments, and set a move-in date.</p></li>
+      <li class="reveal" style="transition-delay:.16s"><span class="n">3</span><h3>Admission</h3><p>If it's a fit, we review the house agreement, confirm her appointments, and set a move-in date.</p></li>
       <li class="reveal" style="transition-delay:.24s"><span class="n">4</span><h3>Stay in the loop</h3><p>With her written consent, we keep the referring provider updated on how she's doing.</p></li>
       </ol>
     </div>
@@ -567,9 +629,8 @@
       </span>
       <span class="social">
         <span class="lbl">Follow along</span>
-        <a href="https://www.facebook.com/ayarecoverywellness" target="_blank" rel="noopener">Facebook</a>
-        <span class="sep">&nbsp;&middot;&nbsp;</span>
-        <a href="https://www.instagram.com/ayarecoverywellness/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/ayarecoverywellness" target="_blank" rel="noopener" aria-label="Aya Recovery &amp; Wellness on Facebook"><img src="assets/icon-facebook-white.svg" alt="" aria-hidden="true" width="22" height="22"></a>
+        <a href="https://www.instagram.com/ayarecoverywellness/" target="_blank" rel="noopener" aria-label="Aya Recovery &amp; Wellness on Instagram"><img src="assets/icon-instagram-white.svg" alt="" aria-hidden="true" width="22" height="22"></a>
       </span>
     </div>
   </div>
