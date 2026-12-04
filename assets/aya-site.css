@@ -211,7 +211,6 @@ footer .sep{color:rgba(255,255,255,.4);}
 footer .social .lbl{font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-right:12px;}
 footer .social{display:inline-flex;align-items:center;flex-wrap:wrap;}
 footer .social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;opacity:.85;}
-footer .social a + a{margin-left:12px;}
 footer .social a:hover,footer .social a:focus-visible{opacity:1;}
 footer .social img{display:block;width:22px;height:22px;}
 footer .reach .em:hover{color:var(--gold-light);}
